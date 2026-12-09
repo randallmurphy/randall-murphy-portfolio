@@ -28,10 +28,15 @@ import persevere from '../assets/icons/persevere.png';
 import ciw from '../assets/icons/ciw.png';
 import freecodecamp from '../assets/icons/freecodecamp.png';
 
-import npmCreateMurphyBackend from '../assets/projects/npmCreateMurphyBackend.jpg';
 import wealthMap from '../assets/projects/wealthMap.jpg';
 import perfectClean from '../assets/projects/perfectClean.jpg';
-import todoApp from '../assets/projects/todoApp.jpg';
+
+// Viewport screenshots of live sites (signed-out screens only for private apps)
+import talentConnectProject   from '../assets/projects/talentConnect.jpeg';
+import persevereTechProject   from '../assets/projects/persevereTechSolutions.jpeg';
+import banyanSolutionsProject from '../assets/projects/banyanSolutions.jpeg';
+import researchDbProject      from '../assets/projects/nationalResearchDb.jpeg';
+import custodianProject       from '../assets/projects/custodian.jpeg';
 
 // ─── NEW LOCAL IMPORTS (assets downloaded via download-assets.sh) ────────────
 import banyanlabs  from '../assets/icons/banyanlabs.png';
@@ -125,46 +130,60 @@ const technologies: Technology[] = [
 // ─── EXPERIENCE ──────────────────────────────────────────────────────────────
 const experiences: Experience[] = [
   {
-    title: 'Full Stack Developer — JONA & COMPASS',
+    title: 'Junior Software Developer w/PM ojt',
     company_name: 'Banyan Labs (via Persevere)',
     icon: banyanlabs,
     iconBg: '#1A1A2E',
-    date: 'Oct 2025 - Present',
+    date: 'Oct 2026 - current',
+  },
+  {
+    title: 'Entry Level Software Developer ',
+    company_name: 'Banyan Labs (via Persevere)',
+    icon: banyanlabs,
+    iconBg: '#1A1A2E',
+    date: 'June 2026 - Oct 2026',
+  },
+  {
+    title: 'Full Stack Developer ',
+    company_name: 'Banyan Labs (via Persevere)',
+    icon: banyanlabs,
+    iconBg: '#1A1A2E',
+    date: 'Oct 2025 - June 2026',
   },
   {
     title: 'Full Stack MERN Web Dev Instructor Assistant',
     company_name: 'Persevere Community (Cohorts 14 & 16 + Incarcerated Students)',
     icon: persevere,
     iconBg: '#0A74DA',
-    date: 'Jan 2025 - Present',
+    date: 'Jan 2025 - Sept 2025',
   },
   {
     title: 'Full Stack MERN Developer',
     company_name: 'Persevere Community',
     icon: persevere,
     iconBg: '#0A74DA',
-    date: 'Jan 2023 - Present',
+    date: 'Jan 2023 - Jan 2025',
   },
   {
     title: 'AWS Solutions Architect in Training',
     company_name: 'Self-Directed Learning',
     icon: aws,
     iconBg: '#FF9900',
-    date: 'Sep 2023 - Present',
+    date: 'Jan 2025 - Present',
   },
   {
     title: 'CIW JavaScript Specialist Candidate',
     company_name: 'Self-Study / Exam Prep',
     icon: ciw,
     iconBg: '#0080FF',
-    date: 'Jul 2024 - Present',
+    date: 'Jul 2025 - Present',
   },
   {
     title: 'Certified Full Stack Developer',
     company_name: 'FreeCodeCamp',
     icon: freecodecamp,
     iconBg: '#006400',
-    date: 'Completed Aug 2024',
+    date: 'Completed Aug 2023',
   },
 ];
 
@@ -228,35 +247,81 @@ const projects: Project[] = [
   },
   {
     id: 'project-4',
-    name: 'create-murphy-backend',
+    name: 'Persevere Talent Connect — AI Career Coach & Job Board',
     description:
-      '⚡ npm package for rapid backend scaffolding — Express + Mongoose production-ready structure in seconds. Built out of real frustration with repetitive setup.',
+      "Standalone employment app for Persevere participants. An AI career coach (Vertex AI Gemini) helps with resumes, cover letters, and interview practice, alongside a resume builder with PDF export, a live Adzuna job board with AI best-fit ranking, daily weekday job leads, and scheduled coaching. Built privacy-first: data minimization, least-privilege Firestore rules, and staff access that never reaches chat history.",
     tags: [
-      { name: 'node.js',  color: 'blue-text-gradient' },
-      { name: 'express',  color: 'green-text-gradient' },
-      { name: 'mongodb',  color: 'pink-text-gradient' },
+      { name: 'sveltekit',      color: 'blue-text-gradient' },
+      { name: 'typescript',     color: 'green-text-gradient' },
+      { name: 'firebase',       color: 'pink-text-gradient' },
+      { name: 'vertex ai',      color: 'blue-text-gradient' },
     ],
-    image: npmCreateMurphyBackend,
+    image: talentConnectProject,
     repo: '',
-    demo: 'https://www.npmjs.com/package/create-murphy-backend',
+    demo: 'https://persevere-talent-connect.web.app',
   },
-  
   {
     id: 'project-6',
-    name: 'TodoApp',
+    name: 'Persevere Technology Solutions',
     description:
-      'A clean, stylish task manager for organizing daily work — built with Next.js and Supabase.',
+      "The public home for COMPASS and Talent Connect on perseverenow.org — a story-driven, presentable deck with persona narratives, step-by-step product walkthrough previews, and a request-a-demo flow. Built as a shared React component package that ships the same accessible experience into multiple host sites, tested with Vitest, Playwright, and Lighthouse CI.",
     tags: [
-      { name: 'next.js',  color: 'blue-text-gradient' },
-      { name: 'supabase', color: 'green-text-gradient' },
-      { name: 'css',      color: 'pink-text-gradient' },
+      { name: 'react',      color: 'blue-text-gradient' },
+      { name: 'typescript', color: 'green-text-gradient' },
+      { name: 'next.js',    color: 'pink-text-gradient' },
+      { name: 'playwright', color: 'blue-text-gradient' },
     ],
-    image: todoApp,
+    image: persevereTechProject,
     repo: '',
-    demo: 'https://todo.randalmurphy.com/',
+    demo: 'https://perseverenow.org/technology-solutions',
+  },
+  {
+    id: 'project-7',
+    name: 'Banyan Labs Tech Solutions',
+    description:
+      "The Banyan Labs edition of the Tech Solutions experience, presenting COMPASS and Talent Connect to partner organizations in reentry, transitional housing, and workforce development. Adds a four-step partnership path — discovery, demo, solution planning, partnership — on top of the shared component package, embedded in banyanlabs.io.",
+    tags: [
+      { name: 'next.js 16',    color: 'blue-text-gradient' },
+      { name: 'typescript',    color: 'green-text-gradient' },
+      { name: 'tailwind css',  color: 'pink-text-gradient' },
+      { name: 'framer motion', color: 'blue-text-gradient' },
+    ],
+    image: banyanSolutionsProject,
+    repo: '',
+    demo: 'https://banyanlabs.io/solutions',
+  },
+  {
+    id: 'project-8',
+    name: 'Persevere National Research Database',
+    description:
+      "Internal research and partnership intelligence platform for Persevere's national outreach. Turns OJT students' spreadsheet research into a normalized Supabase/PostgreSQL database of states, agencies, facilities, and contacts via a Python ingestion pipeline, with a React dashboard for progress tracking, QA queues, and Gemini-assisted data review.",
+    tags: [
+      { name: 'react 19',   color: 'blue-text-gradient' },
+      { name: 'typescript', color: 'green-text-gradient' },
+      { name: 'postgresql', color: 'pink-text-gradient' },
+      { name: 'python',     color: 'blue-text-gradient' },
+    ],
+    image: researchDbProject,
+    repo: '',
+    demo: '',
+  },
+  {
+    id: 'project-9',
+    name: 'Custodian — AI Agent Governance & Audit',
+    description:
+      "A governance and audit layer for autonomous AI agents. Python and JS/TS SDKs wrap LangChain, Claude Agent SDK, and OpenAI Agents SDK tool calls; a Go ingestion service writes every action to a hash-chained, tamper-evident store with field-level encryption; a Next.js dashboard gives compliance teams the audit trail. Multi-tenant with isolation tested at three layers.",
+    tags: [
+      { name: 'go',         color: 'blue-text-gradient' },
+      { name: 'next.js',    color: 'green-text-gradient' },
+      { name: 'typescript', color: 'pink-text-gradient' },
+      { name: 'postgresql', color: 'blue-text-gradient' },
+    ],
+    image: custodianProject,
+    repo: '',
+    demo: 'https://custodian-tan-psi.vercel.app',
   },
   // {
-  //   id: 'project-7',
+  //   id: 'project-10',
   //   name: 'Nyeusi Fest Site',
   //   description:
   //     'Demo concert website for a music festival — immersive, animated, and built to feel alive.',
